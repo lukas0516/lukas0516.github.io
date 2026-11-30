@@ -1,9 +1,26 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"IEEE TITS":
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"IEEE TTE":
+  color: "#00629b"
 
-"Vision":
-  color: "#009f36"
+"IEEE TCST":
+  color: "#005a87"
+
+"IEEE TVT":
+  color: "#0077b6"
+
+"IEEE IV":
+  color: "#1d4ed8"
+
+"Energy":
+  color: "#0f766e"
+
+"SCTS":
+  color: "#4f46e5"
+
+"Machines":
+  color: "#6d28d9"
+
+"SAE":
+  color: "#334155"
