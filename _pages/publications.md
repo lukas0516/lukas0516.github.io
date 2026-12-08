@@ -13,7 +13,7 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-Publications are organized by authorship role: **First Author** (4), **Corresponding Author** (0), and **Co-Author** (16). Any future paper where Qun Wang serves as both First and Corresponding Author will be listed under First Author with an explicit badge to avoid duplication.
+Publications are organized by authorship role: **First Author** (6), **Corresponding Author** (3), and **Co-Author** (16). Any paper where Qun Wang serves as both First and Corresponding Author is listed under First Author with an explicit badge to avoid duplication.
 
 ## First Author
 
@@ -22,8 +22,6 @@ Publications are organized by authorship role: **First Author** (4), **Correspon
 </div>
 
 ## Corresponding Author
-
-_No corresponding-authored publications to date._
 
 <div class="publications">
 {% bibliography --query @*[role=corresponding] %}

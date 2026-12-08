@@ -18,6 +18,10 @@
   color: "#1d4ed8"
   url: https://ieeexplore.ieee.org/xpl/conhome/1000370/all-proceedings
 
+"IEEE VTC":
+  color: "#1e40af"
+  url: https://ieeexplore.ieee.org/xpl/conhome/1000797/all-proceedings
+
 "Energy":
   color: "#0f766e"
   url: https://www.sciencedirect.com/journal/energy
@@ -49,6 +53,10 @@
 "Machines":
   color: "#6d28d9"
   url: https://www.mdpi.com/journal/machines
+
+"J. Automob. Eng.":
+  color: "#9f1239"
+  url: https://journals.sagepub.com/home/pid
 
 "SAE":
   color: "#334155"
