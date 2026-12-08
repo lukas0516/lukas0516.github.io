@@ -1,26 +1,55 @@
 "IEEE TITS":
   color: "#00369f"
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979
 
 "IEEE TTE":
   color: "#00629b"
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6570653
 
 "IEEE TCST":
   color: "#005a87"
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=87
 
 "IEEE TVT":
   color: "#0077b6"
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=25
 
 "IEEE IV":
   color: "#1d4ed8"
+  url: https://ieeexplore.ieee.org/xpl/conhome/1000370/all-proceedings
 
 "Energy":
   color: "#0f766e"
+  url: https://www.sciencedirect.com/journal/energy
+
+"AEI":
+  color: "#0369a1"
+  url: https://www.sciencedirect.com/journal/advanced-engineering-informatics
+
+"ATE":
+  color: "#b45309"
+  url: https://www.sciencedirect.com/journal/applied-thermal-engineering
+
+"IJHE":
+  color: "#0e7490"
+  url: https://www.sciencedirect.com/journal/international-journal-of-hydrogen-energy
+
+"Energy Tech.":
+  color: "#047857"
+  url: https://onlinelibrary.wiley.com/journal/21944296
+
+"EJMA":
+  color: "#7c2d12"
+  url: https://www.sciencedirect.com/journal/european-journal-of-mechanics-a-solids
 
 "SCTS":
   color: "#4f46e5"
+  url: https://www.springer.com/journal/11431
 
 "Machines":
   color: "#6d28d9"
+  url: https://www.mdpi.com/journal/machines
 
 "SAE":
   color: "#334155"
+  url: https://www.sae.org/

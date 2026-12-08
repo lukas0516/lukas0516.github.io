@@ -36,4 +36,4 @@ My research focuses on the energy-saving optimization and safety-guaranteed driv
 - **Human Driving Behavior Modeling**: Calibrated the driving preferences of different human drivers using a field-collected dataset into a joint distribution (see [IEEE TITS 2023](https://ieeexplore.ieee.org/abstract/document/10359483)).
 - **Multi-agent Car-following Control**: Proposed a car-following strategy based on multi-agent reinforcement learning (see [IEEE TTE 2024](https://ieeexplore.ieee.org/abstract/document/10487970)).
 
-I have published more than 10 papers in leading journals and conferences, including *IEEE Transactions* and *Energy*.
+I have published 20 papers in leading journals and conferences, including *IEEE Transactions*, *Energy*, and *Advanced Engineering Informatics*.
